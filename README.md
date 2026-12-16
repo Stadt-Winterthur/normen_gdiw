@@ -13,6 +13,7 @@ Dieses Dokument gibt eine Zusammenstellung der in der **Geodateninfrastruktur Wi
 | **DM01AVCH24**| Datenmodell der Amtlichen Vermessung des Kantons Zürich                                                |
 | **DXF**       | Drawing Interchange Format                                                                              |
 | **eCH**       | E-Government Standards Schweiz                                                                          |
+| **ETL**       | Extract Transform Load                                                                                  |
 | **FME**       | Feature Manipulation Engine                                                                          |
 | **GeoJSON**   | Geospatial JavaScript Object Notation                                                                   |
 | **GIS**       | Geoinformationssystem                                                                                   |
