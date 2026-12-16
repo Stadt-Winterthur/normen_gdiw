@@ -65,5 +65,6 @@ Die folgende Tabelle enthält eine möglichst vollständige Übersicht derjenige
 | Jira                                            | Ticket- und Kollaborations-Plattform       | Atlassian         | 🇦🇺 Sydney, Australien   |
 | RealWorks, Business Center u.v.w.m.             | Auswertung und Verarbeitung von Punktwolken, Geländedaten, Totalstation etc.  | Trimble via allnav  | 🇺🇸 Westminster, USA   |
 | Mavic 3E RTK  | Drohne mit RTK-Modul  | DJI via allnav | 🇨🇳 Shenzhen, China   |
+| ChatGPT  | Chatbot/LLM  | OpenAI | 🇺🇸 San Francisco, USA   |
 
 Die hier gelisteten Produktnamen sind eingetragene Marken der jeweiligen Unternehmen. Die Stadt Winterthur erhebt keinen Anspruch auf diese Marken.
