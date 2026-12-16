@@ -60,7 +60,7 @@ Die folgende Tabelle enthält eine möglichst vollständige Übersicht derjenige
 | Diverse AutoCAD Map Fachschalen                 | Leitungskataster, Strassenmanagement u.a.  | Geobox AG         | 🇨🇭 Winterthur, Schweiz  |
 | Digitilt Inklinometer und Reader                | Inklinometermessungen                      | GeoSolutions International Ltd.  | 🇨🇭 Othmarsingen, Schweiz   |
 | TBview                                          | Intranet-WebGIS-Client & Viewer            | GERST engineering | 🇩🇪 Rheine, Deutschland  |
-| FME                                             | ETL- und Automations-Platform für Geodaten | Safe Software     | 🇨🇦 Surrey, Kanada       |
+| FME                                             | ETL- und Automations-Plattform für Geodaten | Safe Software     | 🇨🇦 Surrey, Kanada       |
 | Diverse Autodesk-Applikationen (AutoCAD Map 3D) | CAD-/GIS-Authoring & Basis für Fachschalen | Autodesk          | 🇺🇸 San Francisco, USA   |
 | ArcGIS                                          | Desktop- und Online-GIS                    | Esri              | 🇺🇸 Redlands, USA        |
 | rmGEO, Reality3D                                | Punktwolken-Verarbeitung, vermessungstechnische Auswertungen | rmData         | 🇦🇹 Pinkafeld, Österreich |
