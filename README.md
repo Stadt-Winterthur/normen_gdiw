@@ -20,6 +20,7 @@ Dieses Dokument gibt eine Zusammenstellung der in der **Geodateninfrastruktur Wi
 | **GWR**       | Gebäude- und Wohnungsregister                                                                           |
 | **ISO**       | International Organization for Standardization                                                          |
 | **JSON**      | JavaScript Object Notation                                                                              |
+| **LLM**       | Large Language Model                                                                                    |
 | **OGC**       | Open Geospatial Consortium                                                                              |
 | **RFC**       | Request for Comments                                                                                    |
 | **SIA**       | Schweizerischer Ingenieur- und Architektenverein                                                        |
